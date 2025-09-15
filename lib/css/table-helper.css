@@ -1,0 +1,103 @@
+/* Table Helper CSS */
+.table-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+}
+
+.animated-table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.animated-table thead th {
+    background: #f8f9fa;
+    color: #495057;
+    font-weight: 600;
+    padding: 12px 15px;
+    border: none;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.sortable {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s ease;
+}
+
+.sortable:hover {
+    background: #e9ecef;
+}
+
+.sort-icon {
+    float: right;
+    margin-top: 2px;
+    opacity: 0.5;
+    color: #6c757d;
+}
+
+.sortable:hover .sort-icon {
+    opacity: 0.8;
+}
+
+.animated-table tbody tr {
+    transition: background-color 0.2s ease;
+    animation: fadeInUp 0.3s ease forwards;
+}
+
+.animated-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+.animated-table tbody td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.badge {
+    padding: 8px 12px;
+    font-size: 0.85em;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-sm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.table-responsive {
+    border-radius: 8px;
+}
+
+.sticky-top {
+    z-index: 10;
+}
+
+.table-row-highlight {
+    animation: highlightRow 1s ease;
+}
+
+@keyframes highlightRow {
+    0% { background: rgba(102, 126, 234, 0.3); }
+    100% { background: transparent; }
